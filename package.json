@@ -1,0 +1,13 @@
+{
+  "name": "@vcsoc/pi-prompt-history",
+  "version": "0.1.0",
+  "description": "Project-scoped /history extension for pi with persistent prompt history stored in .pi/history/data.json",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
