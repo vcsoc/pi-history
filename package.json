@@ -1,13 +1,26 @@
 {
-  "name": "@vcsoc/pi-prompt-history",
-  "version": "0.1.0",
+  "name": "@vcsoc/pi-history",
+  "version": "0.2.0",
+  "type": "module",
+  "author": "vcsoc <vcsoc@outlook.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vcsoc/pi-history.git"
+  },
   "description": "Project-scoped /history extension for pi with persistent prompt history stored in .pi/history/data.json",
   "keywords": ["pi-package"],
   "license": "MIT",
+  "files": ["extensions/", "README.md", "CHANGELOG.md", "LICENSE"],
   "pi": {
-    "extensions": ["./extensions"]
+    "extensions": ["./extensions/prompt-history/index.ts"]
+  },
+  "scripts": {
+    "test": "node --test extensions/prompt-history/test/regression.test.mjs",
+    "test:tui": "python3 extensions/prompt-history/test/history-tui-smoke.py",
+    "check": "npm test"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
   }
 }

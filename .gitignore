@@ -1,0 +1,7 @@
+node_modules/
+.pi/
+.pi-recovery/
+.pi-reports/
+.DS_Store
+__pycache__/
+*.tgz
